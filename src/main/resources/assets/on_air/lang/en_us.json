@@ -1,0 +1,17 @@
+{
+  "key.categories.on_air": "On Air",
+  "key.on_air.rec": "Toggle [REC] tag",
+  "key.on_air.live": "Toggle [LIVE] tag",
+
+  "on_air.hover.rec": "Recording: what you say and do near them may be recorded",
+  "on_air.hover.live": "Streaming live: what you say and do near them may be broadcast",
+
+  "on_air.self.on": "Your %s tag is on. Type /%s again to turn it off.",
+  "on_air.self.off": "Your tag is off.",
+  "on_air.reminder": "Your %s tag is still on. Type /%s off to turn it off.",
+
+  "on_air.announce.on.rec": "%s %s is now recording",
+  "on_air.announce.on.live": "%s %s is now live",
+  "on_air.announce.off.rec": "%s stopped recording",
+  "on_air.announce.off.live": "%s is no longer live"
+}

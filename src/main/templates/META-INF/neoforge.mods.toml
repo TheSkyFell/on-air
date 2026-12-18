@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+issueTrackerURL="https://github.com/TheSkyFell/on-air/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+displayURL="https://github.com/TheSkyFell/on-air"
+authors="${mod_authors}"
+credits="Made for the Create: Mint & Machine modpack"
+# Works with the mod on the server only (tags in chat and the tab list) or on both sides (tags above heads too)
+displayTest="IGNORE_ALL_VERSION"
+description='''
+Lets players show a red [REC] or [LIVE] tag next to their name while they record or stream, so others know. /rec and /live turn it on and off. The tag shows in chat, in the tab list and above the player's head, and stays on until they turn it off, even across logins.
+'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="${neo_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
