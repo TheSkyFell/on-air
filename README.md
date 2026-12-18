@@ -13,7 +13,11 @@ Players who record or stream can show a red **[REC]** or **[LIVE]** tag next to 
 | `/rec on`, `/live on` | Turns that tag on (switching from the other one). |
 | `/rec off`, `/live off` | Turns any tag off. |
 
-Every player can use them; no operator rights needed. There are also two keybinds, **Toggle [REC] tag** and **Toggle [LIVE] tag**, under "On Air" in Controls. They're unbound by default, so they never clash with another mod's keys.
+Every player can use them; no operator rights needed.
+
+**Pause menu button:** the pause menu has an **On Air** button in its top-left corner that shows your tag. Clicking it switches Off → [REC] → [LIVE] → Off. It sits in a corner, away from the menu's own buttons, so it doesn't collide with mods or scripts that rearrange them. It only appears on servers and singleplayer worlds that have On Air. In singleplayer the paused game runs the change when you go back to it.
+
+**Keybinds:** **Toggle [REC] tag** and **Toggle [LIVE] tag**, under "On Air" in Controls. They're unbound by default, so they never clash with another mod's keys.
 
 ## Where the tag shows
 
@@ -27,7 +31,7 @@ The tag **stays on until the player turns it off**, through death, dimension cha
 ## Server only, or both sides
 
 - **On both server and clients** (as in the modpack): everything above.
-- **On the server only:** clients without the mod can still join. They see the tag in chat and in the tab list, but not above heads, and have no keybinds.
+- **On the server only:** clients without the mod can still join. They see the tag in chat and in the tab list, but not above heads, and have no keybinds or pause menu button (they can still type the commands).
 
 ## Config
 
@@ -36,6 +40,15 @@ The tag **stays on until the player turns it off**, through death, dimension cha
 ```toml
 #Tell everyone in chat when a player turns their [REC] or [LIVE] tag on or off.
 announce = true
+```
+
+`config/on_air-client.toml`, each player's own:
+
+```toml
+#Which corner of the pause menu the On Air button sits in, or HIDDEN for no button.
+#It only shows on servers (and singleplayer worlds) that have On Air.
+#Allowed Values: TOP_LEFT, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT, HIDDEN
+pause_button = "TOP_LEFT"
 ```
 
 ## Notes

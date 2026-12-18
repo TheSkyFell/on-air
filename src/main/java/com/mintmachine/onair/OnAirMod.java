@@ -14,7 +14,8 @@ import net.neoforged.neoforge.common.NeoForge;
  * <li>{@link AirStatus}: the three states and the tag each one shows.</li>
  * <li>{@link OnAirServer}: the /rec and /live commands, the tag in chat and the tab list, saving it with the player.</li>
  * <li>{@link StatusPayload}: tells clients who has a tag, for the name above each player's head.</li>
- * <li>{@code client.OnAirClient}: the name above the head, and two keybinds (unbound by default).</li>
+ * <li>{@code client.OnAirClient}: the name above the head, two keybinds (unbound by default) and a pause menu
+ * button.</li>
  * </ul>
  */
 @Mod(OnAirMod.MOD_ID)
@@ -27,7 +28,7 @@ public final class OnAirMod {
         container.registerConfig(ModConfig.Type.COMMON, OnAirConfig.SPEC);
         OnAirServer.register(NeoForge.EVENT_BUS);
         if (FMLEnvironment.dist == Dist.CLIENT) {
-            com.mintmachine.onair.client.OnAirClient.register(modBus);
+            com.mintmachine.onair.client.OnAirClient.register(modBus, container);
         }
     }
 }

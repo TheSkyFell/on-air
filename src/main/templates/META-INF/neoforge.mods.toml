@@ -13,7 +13,7 @@ credits="Made for the Create: Mint & Machine modpack"
 # Works with the mod on the server only (tags in chat and the tab list) or on both sides (tags above heads too)
 displayTest="IGNORE_ALL_VERSION"
 description='''
-Lets players show a red [REC] or [LIVE] tag next to their name while they record or stream, so others know. /rec and /live turn it on and off. The tag shows in chat, in the tab list and above the player's head, and stays on until they turn it off, even across logins.
+Lets players show a red [REC] or [LIVE] tag next to their name while they record or stream, so others know. /rec and /live, or the On Air button on the pause menu, turn it on and off. The tag shows in chat, in the tab list and above the player's head, and stays on until they turn it off, even across logins.
 '''
 
 [[dependencies.${mod_id}]]

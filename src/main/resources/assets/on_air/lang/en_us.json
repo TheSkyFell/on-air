@@ -3,6 +3,10 @@
   "key.on_air.rec": "Toggle [REC] tag",
   "key.on_air.live": "Toggle [LIVE] tag",
 
+  "on_air.pause.button": "On Air: %s",
+  "on_air.pause.off": "Off",
+  "on_air.pause.tooltip": "Click to switch: Off → [REC] → [LIVE] → Off. Others see the tag next to your name.",
+
   "on_air.hover.rec": "Recording: what you say and do near them may be recorded",
   "on_air.hover.live": "Streaming live: what you say and do near them may be broadcast",
 
